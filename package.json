@@ -1,0 +1,17 @@
+{
+  "name": "collab-bot",
+  "version": "1.0.0",
+  "description": "Discord Collab Bot — private chat rooms via /collab",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.6.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
